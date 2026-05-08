@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>API Rick and Morty</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fondo">
+    <header>
+        <img src="imagenes/logo.png" alt="" class="logo">
+        <div class="filters">
+            <span id="page-indicator" style="color: white; margin-right: 10px;"></span>
+            <select name="generos" id="generos">
+                <option value="all">Todos los géneros</option>
+                <option value="female">Femenino</option>
+                <option value="male">Masculino</option>
+                <option value="unknown">Desconocido</option>
+                <option value="genderless">Sin Genero</option>
+            </select>
+        </div>
+    </header>
+
+    <div id="loading">
+        <div class="spinner"></div>
+        <p>Cargando... <span id="timer">0s</span></p>
+    </div>
+    <main>
+        <ul id="character"></ul>
+        <div class="pagination-controls">
+            <button id="prevBtn" onclick="navigate('prev')">Anterior</button>
+            <span id="page-counter" style="color: white; font-weight: bold; font-size: 1.5rem; margin: 0 15px;">1</span>
+            <button id="nextBtn" onclick="navigate('next')">Siguiente</button>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="API.js"></script> 
+</body>
+</html>
